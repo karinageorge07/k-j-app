@@ -1,0 +1,1 @@
+{ "id": "./", "name": "K + J", "short_name": "K + J", "lang": "es", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f9efe6", "theme_color": "#f9efe6", "icons": [{ "src": "icono.png", "sizes": "512x512", "type": "image/png" }] }
